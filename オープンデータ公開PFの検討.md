@@ -151,7 +151,7 @@ X: 適していない
   * PR、commit logでオープンデータの差分の確認が可能。  
     * [https://github.com/takamatsu-city/opendata/pull/635](https://github.com/takamatsu-city/opendata/pull/635)  
   * Geoloniaのopendata-editorを利用した編集リンクがある。  
-  * README.mdで管理リンク集。
+  * README.mdを用いたリンク集があり簡易的なデータ一覧の役割を果たしている。
 
 ### **2\. CKAN**
 
