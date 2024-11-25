@@ -101,7 +101,7 @@ X: 適していない
 3. **技術者向け**  
    * 主に技術者を対象としており、APIやカタログ機能がないため一般利用者には不向き。  
 4. **制限あり**  
-   * **個々のファイルサイズ**：100MBを超えるファイルはプッシュできない。50MBを超えるファイルを追加しようとすると警告が表示されます。  
+   * **個々のファイルサイズ**：100MBを超えるファイルはプッシュできない。50MBを超えるファイルを追加しようとすると警告が表示される。  
    * **リポジトリ全体のサイズ**：1GB未満に保つことが推奨され、5GBを超えないようにすることを強く推奨。  
    * [https://docs.github.com/ja/repositories/working-with-files/managing-large-files/about-large-files-on-github](https://docs.github.com/ja/repositories/working-with-files/managing-large-files/about-large-files-on-github)
 
