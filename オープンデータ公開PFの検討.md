@@ -177,7 +177,7 @@ X: 適していない
   * 利用者が地図などでデータを視覚化できる仕組みを提供。  
   * 市民や一般利用者向けの直感的なUIでデータ活用を促進。  
 * **気がついたこと:**  
-  * 上記のGithubPagesでデータとともに構築されている。  
+  * 上記のレポジトリのGithubPagesでデータとともに構築されている。  
   * データ更新情報を取得する仕組み  
     * [https://github.com/takamatsu-city/opendata/blob/main/build/js/main.js](https://github.com/takamatsu-city/opendata/blob/main/build/js/main.js)
 
