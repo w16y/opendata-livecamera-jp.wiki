@@ -142,7 +142,7 @@ X: 適していない
 ### **1\. GitHub**
 
 * **リポジトリURL**:[https://github.com/takamatsu-city/opendata/\#%E9%AB%98%E6%9D%BE%E5%B8%82%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF](https://github.com/takamatsu-city/opendata/#%E9%AB%98%E6%9D%BE%E5%B8%82%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF)  
-* GitHubはデータの**バージョン管理**やコード共有、軽量なデータセットの公開に利用されています。  
+* GitHubはデータの**バージョン管理**やコード共有、軽量なデータセットの公開に利用。  
 * **主な用途**:  
   * 小規模データ（CSVやGeoJSONファイル）の保存と公開。  
   * 更新履歴の管理（データ変更履歴が明確）。  
