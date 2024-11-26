@@ -159,7 +159,7 @@ X: 適していない
 ### **2\. CKAN**
 
 * **ポータルURL**:[https://opendata.smartcity-takamatsu.jp/odp/](https://opendata.smartcity-takamatsu.jp/odp/)  
-* CKANは、データカタログ管理、API生成。  
+* CKANは、データカタログ管理、API生成が強み。  
 * **主な用途**:  
   * 複数データセットを一元管理し、使いやすい形で公開。  
   * 検索機能やタグ付けで利用者が目的のデータを素早く見つけられる。  
